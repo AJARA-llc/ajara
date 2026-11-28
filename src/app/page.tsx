@@ -47,7 +47,7 @@ const pillars = [
     tagline: "AIアプリ開発スクール・アプリ開発コーチング",
     description:
       "AIでアプリを作れるようになりたい人も、作りたいアイデアがある人も。学ぶことからリリースすることまで支援するオンラインスタジオ。30分の無料相談受付中。",
-    href: "/studio",
+    href: "https://studio.ajara.co.jp/",
     cta: "サービスを見る",
   },
 ];
