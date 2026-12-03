@@ -502,12 +502,12 @@ export default function ReskillingPage() {
                         <span className="text-snow text-sm">¥400,000</span>
                       </li>
                       <li className="flex items-center justify-between py-3">
-                        <span className="text-slate-400 text-sm">経費助成（75%）</span>
-                        <span className="text-snow text-sm">− ¥300,000</span>
+                        <span className="text-slate-400 text-sm">経費助成（75%・eラーニングの上限15万円）</span>
+                        <span className="text-snow text-sm">− ¥150,000</span>
                       </li>
                       <li className="flex items-center justify-between py-3 last:pb-0">
-                        <span className="text-accent font-medium text-sm">経費の実質負担（25%）</span>
-                        <span className="text-accent font-medium text-sm">約 ¥100,000</span>
+                        <span className="text-accent font-medium text-sm">経費の実質負担</span>
+                        <span className="text-accent font-medium text-sm">約 ¥250,000</span>
                       </li>
                     </ul>
                   </div>
